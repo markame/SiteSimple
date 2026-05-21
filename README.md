@@ -31,7 +31,7 @@ git clone https://github.com/markame/SiteSimple.git
 Entre na pasta do projeto:
 
 ```bash
-cd SEU_REPOSITORIO
+cd SiteSimple
 ```
 
 ---
